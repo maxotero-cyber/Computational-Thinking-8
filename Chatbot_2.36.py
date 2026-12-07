@@ -1,2 +1,25 @@
-print("Hello, Welcome to Chatbot 2.36") 
-print("")
+print (" ")
+print("Hello, Welcome to . . .") 
+print("CHATBOT 2.36")
+input()
+print(" ")
+print("What is your name?")
+name = input("")
+print("What do you want to talk about today?")
+print("I can talk to you, tell you jokes and talk about school.")
+print (" ")
+print("Type y for you, j for jokes, and s for school.")
+print (" ")
+subject = input("")
+print (" ")
+print (" ")
+if subject == "j":
+    print("Ok! Jokes it is!")
+    print ("Do you want to tell me a joke or me tell you a joke?")
+    print ("")
+if subject == "y":
+    print("Ok! talking about you it is!")
+if subject == "s":
+    print("Ok! school it is!")
+else:
+    print ("I cant talk about that try again") 
